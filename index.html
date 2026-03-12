@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Job Portal</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<header class="hero">
+<h1>💼 Naukri.com</h1>
+<p>Find your dream job</p>
+</header>
+
+<div class="controls">
+
+<input type="text" id="search" placeholder="Search jobs..." onkeyup="searchJobs()">
+
+<select id="categoryFilter" onchange="filterJobs()">
+<option value="all">All Categories</option>
+<option value="IT">IT</option>
+<option value="Marketing">Marketing</option>
+<option value="Finance">Finance</option>
+<option value="Design">Design</option>
+</select>
+
+</div>
+
+<div id="jobList" class="job-container"></div>
+
+<div class="apply-section">
+
+<h2>Apply for Job</h2>
+
+<form id="applyForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Email" required>
+
+<input type="text" id="jobTitle" placeholder="Job Title" required>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
